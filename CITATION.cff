@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset in journalism, research, or e-invoicing compliance work, please cite it as below."
+type: dataset
+title: "2027 German E-Rechnung Audit of 150 Open-Source Invoice & E-Commerce Templates (EN 16931 & BR-CO-09)"
+version: "1.0.0"
+date-released: "2026-12-26"
+license: "MIT"
+url: "https://tryouraitools.com/research/en16931-invoice-templates-rounding-audit-2027/"
+repository-code: "https://github.com/xiaomo945/en16931-invoice-templates-dataset-2027"
+authors:
+  - name: "TryOurAITools.com Research"
+keywords:
+  - en-16931
+  - xrechnung
+  - zugferd
+  - e-rechnung
+  - br-co-09
+  - peppol
+  - vat-rounding

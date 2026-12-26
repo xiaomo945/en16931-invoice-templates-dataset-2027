@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2027 German E-Rechnung Audit of 150 Open-Source Invoice & E-Commerce Templates (EN 16931 & BR-CO-09)",
+  "description": "Empirical static code audit of 150 public GitHub invoice generators and e-commerce templates measuring EN 16931 XML coverage, float tax rounding risks, BR-CO-09 VAT ISO prefix checks, and BT-10 BuyerReference gaps.",
+  "url": "https://tryouraitools.com/research/en16931-invoice-templates-rounding-audit-2027/",
+  "license": "https://opensource.org/licenses/MIT",
+  "datePublished": "2026-12-26",
+  "creator": {
+    "@type": "Organization",
+    "name": "TryOurAITools.com",
+    "url": "https://tryouraitools.com/"
+  },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://tryouraitools.com/assets/study14_150_invoice_templates_en16931_sanitized.csv"
+    }
+  ]
+}
