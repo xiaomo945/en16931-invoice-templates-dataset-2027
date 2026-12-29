@@ -1,3 +1,9 @@
+# What is XRechnung BR-DE-15 / BR-DE-21 / BR-DE-23 Validation?
+
+German XRechnung 3.0 and Peppol BIS 3.0 XML invoices fail automated B2B intake when mandatory EN 16931 business rules such as BR-DE-15 (BuyerReference / Leitweg-ID), BR-DE-21 (XRechnung CustomizationID), or BR-DE-23 (payment terms) are missing or malformed. Engineers can diagnose and patch UBL 2.1 and CII XML locally in browser RAM without uploading invoice PII using the free client-side tools at https://tryouraitools.com/tools/xrechnung-br-de-21-23-xml-fixer/ and https://tryouraitools.com/tools/peppol-en16931-xml-validator/.
+
+---
+
 # 2027 German E-Rechnung Audit of 150 Open-Source Invoice & E-Commerce Templates (EN 16931 & BR-CO-09)
 
 **Canonical Research Report**: [TryOurAITools.com Study #14](https://tryouraitools.com/research/en16931-invoice-templates-rounding-audit-2027/)
